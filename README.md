@@ -95,6 +95,7 @@ Production monitoring, trace capture, and online evaluation platforms.
 - [Helicone](https://github.com/Helicone/helicone) - One-line-of-code LLM observability platform for monitoring, evaluating, and experimenting in production.
 - [LangSmith](https://github.com/langchain-ai/langsmith-sdk) - LangChain's platform for tracing, evaluating, and monitoring LLM applications in development and production.
 - [Braintrust](https://www.braintrust.dev) - Eval and observability platform combining dataset-driven scoring with production trace monitoring.
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) - Connectors for measuring AI outputs and exporting evidence for evaluation and human-review workflows.
 
 ## Benchmarks and Datasets
 
